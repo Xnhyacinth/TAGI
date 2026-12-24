@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 export NCCL_P2P_DISABLE=1
-# export HF_HOME=/mnt/publiccache/huggingface/
+# export HF_HOME=$HOME/.cache/huggingface
 # export HF_DATASETS_OFFLINE=1 TRANSFORMERS_OFFLINE=1
 port=$(shuf -i25000-30000 -n1)
 num_gpus=${1:-"1"}
